@@ -12,17 +12,17 @@ knitr::opts_chunk$set(echo = TRUE)
 ```
 
 ```{r install, include=FALSE}
-#install.packages('knitr')
-#install.packages("rmarkdown")
-#install.packages("dplyr")
-#install.packages("tidyverse")
-#install.packages("caTools1.14")
+# install.packages('knitr')
+# install.packages("rmarkdown")
+# install.packages("dplyr")
+# install.packages("tidyverse")
+# install.packages("caTools")
 
 library(knitr)
 library(rmarkdown)
 library(dplyr)
 library(tidyverse)
-#library(caTools1.14)
+# library(caTools)
 
 
 ```
